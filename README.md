@@ -13,6 +13,8 @@ It only reads your own potion effects, which the game already shows you, so it i
 ## Install
 Requires Minecraft **1.21.11**, Fabric Loader, and Fabric API. Download the JAR above and put it in your Minecraft `mods` folder. Mod Menu is optional and provides the in-game settings screen.
 
+This is an experimental project I'm sharing while experimenting with it. Some code was written with AI assistance and has not been independently reviewed. Download and use it at your own risk.
+
 ## Settings
 - **Mod Menu** (optional mod): Mods -> Effect Alert -> Config. Page through the effects to toggle each one and set its warning time,
   and on/off for sound, chat and action bar.
