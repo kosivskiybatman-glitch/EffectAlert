@@ -1,9 +1,17 @@
 # Effect Alert (Fabric, Minecraft 1.21.11, client-only)
 
-Warns you before vanilla potion effects run out, and when they end.
-Defaults: **all effects** at 10 seconds left, except **Invisibility** at 25 seconds left.
+> **Experimental:** This mod is shared for experimenting and testing. It may have bugs or change; use it at your own risk and back up important worlds.
+
+**[Download the experimental 1.1.0 JAR](https://github.com/kosivskiybatman-glitch/EffectAlert/releases/download/v1.1.0/effect-alert-1.1.0.jar)** from the GitHub release.
+The uploaded JAR defaults to warnings for Strength at 10 seconds and Invisibility at 30 seconds. You can customize effects and alert times in Mod Menu or with chat commands.
+
+Effect Alert warns you before vanilla potion effects run out, and when they end.
+The current source project defaults to **all effects** at 10 seconds left, except **Invisibility** at 25 seconds left.
 You get a countdown in the action bar, one chat line when the warning starts, and a sound.
 It only reads your own potion effects, which the game already shows you, so it is not a cheat.
+
+## Install
+Requires Minecraft **1.21.11**, Fabric Loader, and Fabric API. Download the JAR above and put it in your Minecraft `mods` folder. Mod Menu is optional and provides the in-game settings screen.
 
 ## Settings
 - **Mod Menu** (optional mod): Mods -> Effect Alert -> Config. Page through the effects to toggle each one and set its warning time,
