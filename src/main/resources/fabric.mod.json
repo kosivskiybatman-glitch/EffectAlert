@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "effectalert",
+  "version": "${version}",
+  "name": "Effect Alert",
+  "description": "Warns you when chosen potion effects (default Strength and Invisibility) are about to run out, and when they end. Config via Mod Menu or /effectalert.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.effectalert.EffectAlertClient"
+    ],
+    "modmenu": [
+      "dev.effectalert.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
