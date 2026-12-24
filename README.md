@@ -5,6 +5,9 @@ Defaults: **all effects** at 10 seconds left, except **Invisibility** at 25 seco
 You get a countdown in the action bar, one chat line when the warning starts, and a sound.
 It only reads your own potion effects, which the game already shows you, so it is not a cheat.
 
+also i uploaded this because i want to move it and dont mind about this u can scroll or idk ai coded it so..
+download at ur own risk idrk what ai put there 
+
 ## Settings
 - **Mod Menu** (optional mod): Mods -> Effect Alert -> Config. Page through the effects to toggle each one and set its warning time,
   and on/off for sound, chat and action bar.
